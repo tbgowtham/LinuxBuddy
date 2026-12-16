@@ -1,8 +1,15 @@
 {
   "name": "linux-buddy",
+  "main": "src/worker.py",
   "compatibility_date": "2026-12-15",
+  "compatibility_flags": ["python_workers"],
   "assets": {
     "directory": "./dist",
-    "not_found_handling": "single-page-application"
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*"]
+  },
+  "vars": {
+    "CLOUDFLARE_WORKER": "1"
   }
 }
