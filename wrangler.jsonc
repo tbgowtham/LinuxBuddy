@@ -2,7 +2,9 @@
   "name": "linuxbuddy",
   "main": "src/worker.py",
   "compatibility_date": "2026-12-15",
-  "compatibility_flags": ["python_workers"],
+  "compatibility_flags": [
+    "python_workers"
+],
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",
