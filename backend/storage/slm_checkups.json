@@ -432,6 +432,20 @@
   ],
   "checkups": [
     {
+      "id": "chk-1797386986",
+      "timestamp": "2026-12-16T02:09:46.602237+00:00",
+      "trigger": "startup",
+      "status": "healthy",
+      "totalPackages": 48,
+      "dynamicSlmPackages": 3,
+      "verifiedPackages": 48,
+      "missingSourceWarnings": 0,
+      "distroCount": 8,
+      "slmProbeAccuracyPct": 100.0,
+      "durationMs": 10.35,
+      "summary": "Audited 48 packages across 8 distros; SLM probe accuracy 100.0% (10.35 ms)."
+    },
+    {
       "id": "chk-1797350890",
       "timestamp": "2026-12-15T16:08:10.177767+00:00",
       "trigger": "scheduled",
@@ -626,20 +640,6 @@
       "slmProbeAccuracyPct": 100.0,
       "durationMs": 7.52,
       "summary": "Audited 48 packages across 8 distros; SLM probe accuracy 100.0% (7.52 ms)."
-    },
-    {
-      "id": "chk-1797349999",
-      "timestamp": "2026-12-15T15:53:19.890388+00:00",
-      "trigger": "scheduled",
-      "status": "healthy",
-      "totalPackages": 48,
-      "dynamicSlmPackages": 3,
-      "verifiedPackages": 48,
-      "missingSourceWarnings": 0,
-      "distroCount": 8,
-      "slmProbeAccuracyPct": 100.0,
-      "durationMs": 7.91,
-      "summary": "Audited 48 packages across 8 distros; SLM probe accuracy 100.0% (7.91 ms)."
     }
   ]
 }
