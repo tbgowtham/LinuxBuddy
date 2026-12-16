@@ -9,8 +9,6 @@
     "dev:client": "vite --host 0.0.0.0 --port 5173",
     "dev:server": "python backend/main.py",
     "build": "tsc -b && vite build",
-    "build:pages": "tsc -b && vite build",
-    "deploy:pages": "npm run build && wrangler pages deploy dist",
     "preview": "vite preview --host 0.0.0.0 --port 4173",
     "start": "python app.py"
   },
