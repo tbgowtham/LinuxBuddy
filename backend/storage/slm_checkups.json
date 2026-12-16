@@ -1,0 +1,645 @@
+{
+  "totalCommandSyncs": 13,
+  "recentCommandPackages": [
+    "python",
+    "git",
+    "vlc",
+    "jq",
+    "tmux",
+    "ffmpeg"
+  ],
+  "syncEvents": [
+    {
+      "timestamp": "2026-12-15T15:24:48.217762+00:00",
+      "distro": "fedora",
+      "prompt": "Install VLC, Git and Python on Fedora.",
+      "matchedPackageIds": [
+        "vlc",
+        "git",
+        "python"
+      ],
+      "newlyAddedToLPF": [],
+      "slmPrediction": {
+        "intent": "install_package",
+        "confidence": 99.6,
+        "topPredictions": [
+          {
+            "intent": "install_package",
+            "score": 99.6
+          },
+          {
+            "intent": "driver_setup",
+            "score": 0.3
+          },
+          {
+            "intent": "systemd_service",
+            "score": 0.0
+          }
+        ],
+        "embeddingNorm": 1.0,
+        "attentionTokens": 10,
+        "latencyMs": 6.5
+      }
+    },
+    {
+      "timestamp": "2026-12-15T15:09:18.944387+00:00",
+      "distro": "fedora",
+      "prompt": "Install VLC, Git and Python on Fedora.",
+      "matchedPackageIds": [
+        "vlc",
+        "git",
+        "python"
+      ],
+      "newlyAddedToLPF": [],
+      "slmPrediction": {
+        "intent": "install_package",
+        "confidence": 99.6,
+        "topPredictions": [
+          {
+            "intent": "install_package",
+            "score": 99.6
+          },
+          {
+            "intent": "driver_setup",
+            "score": 0.3
+          },
+          {
+            "intent": "systemd_service",
+            "score": 0.0
+          }
+        ],
+        "embeddingNorm": 1.0,
+        "attentionTokens": 10,
+        "latencyMs": 4.01
+      }
+    },
+    {
+      "timestamp": "2026-12-15T15:05:19.600730+00:00",
+      "distro": "fedora",
+      "prompt": "Install VLC, Git and Python on Fedora.",
+      "matchedPackageIds": [
+        "vlc",
+        "git",
+        "python"
+      ],
+      "newlyAddedToLPF": [],
+      "slmPrediction": {
+        "intent": "install_package",
+        "confidence": 99.6,
+        "topPredictions": [
+          {
+            "intent": "install_package",
+            "score": 99.6
+          },
+          {
+            "intent": "driver_setup",
+            "score": 0.3
+          },
+          {
+            "intent": "systemd_service",
+            "score": 0.0
+          }
+        ],
+        "embeddingNorm": 1.0,
+        "attentionTokens": 10,
+        "latencyMs": 1.65
+      }
+    },
+    {
+      "timestamp": "2026-12-15T14:50:04.140379+00:00",
+      "distro": "fedora",
+      "prompt": "Install VLC, Git and Python on Fedora.",
+      "matchedPackageIds": [
+        "vlc",
+        "git",
+        "python"
+      ],
+      "newlyAddedToLPF": [],
+      "slmPrediction": {
+        "intent": "install_package",
+        "confidence": 99.6,
+        "topPredictions": [
+          {
+            "intent": "install_package",
+            "score": 99.6
+          },
+          {
+            "intent": "driver_setup",
+            "score": 0.3
+          },
+          {
+            "intent": "systemd_service",
+            "score": 0.0
+          }
+        ],
+        "embeddingNorm": 1.0,
+        "attentionTokens": 10,
+        "latencyMs": 1.02
+      }
+    },
+    {
+      "timestamp": "2026-12-15T14:43:55.745863+00:00",
+      "distro": "fedora",
+      "prompt": "Install VLC, Git and Python on Fedora.",
+      "matchedPackageIds": [
+        "vlc",
+        "git",
+        "python"
+      ],
+      "newlyAddedToLPF": [],
+      "slmPrediction": {
+        "intent": "install_package",
+        "confidence": 99.6,
+        "topPredictions": [
+          {
+            "intent": "install_package",
+            "score": 99.6
+          },
+          {
+            "intent": "driver_setup",
+            "score": 0.3
+          },
+          {
+            "intent": "systemd_service",
+            "score": 0.0
+          }
+        ],
+        "embeddingNorm": 1.0,
+        "attentionTokens": 10,
+        "latencyMs": 2.34
+      }
+    },
+    {
+      "timestamp": "2026-12-15T14:28:13.732198+00:00",
+      "distro": "fedora",
+      "prompt": "Install VLC, Git and Python on Fedora.",
+      "matchedPackageIds": [
+        "vlc",
+        "git",
+        "python"
+      ],
+      "newlyAddedToLPF": [],
+      "slmPrediction": {
+        "intent": "install_package",
+        "confidence": 99.6,
+        "topPredictions": [
+          {
+            "intent": "install_package",
+            "score": 99.6
+          },
+          {
+            "intent": "driver_setup",
+            "score": 0.3
+          },
+          {
+            "intent": "systemd_service",
+            "score": 0.0
+          }
+        ],
+        "embeddingNorm": 1.0,
+        "attentionTokens": 10,
+        "latencyMs": 1.13
+      }
+    },
+    {
+      "timestamp": "2026-12-15T13:57:41.903200+00:00",
+      "distro": "fedora",
+      "prompt": "Install VLC, Git and Python on Fedora.",
+      "matchedPackageIds": [
+        "vlc",
+        "git",
+        "python"
+      ],
+      "newlyAddedToLPF": [],
+      "slmPrediction": {
+        "intent": "install_package",
+        "confidence": 99.6,
+        "topPredictions": [
+          {
+            "intent": "install_package",
+            "score": 99.6
+          },
+          {
+            "intent": "driver_setup",
+            "score": 0.3
+          },
+          {
+            "intent": "systemd_service",
+            "score": 0.0
+          }
+        ],
+        "embeddingNorm": 1.0,
+        "attentionTokens": 10,
+        "latencyMs": 0.72
+      }
+    },
+    {
+      "timestamp": "2026-12-15T13:57:37.236374+00:00",
+      "distro": "ubuntu",
+      "prompt": "Install ffmpeg, jq and tmux on Ubuntu",
+      "matchedPackageIds": [
+        "ffmpeg",
+        "tmux",
+        "jq"
+      ],
+      "newlyAddedToLPF": [],
+      "slmPrediction": {
+        "intent": "install_package",
+        "confidence": 99.3,
+        "topPredictions": [
+          {
+            "intent": "install_package",
+            "score": 99.3
+          },
+          {
+            "intent": "driver_setup",
+            "score": 0.5
+          },
+          {
+            "intent": "systemd_service",
+            "score": 0.1
+          }
+        ],
+        "embeddingNorm": 1.0,
+        "attentionTokens": 11,
+        "latencyMs": 1.09
+      }
+    },
+    {
+      "timestamp": "2026-12-15T13:57:37.208451+00:00",
+      "distro": "fedora",
+      "prompt": "Install VLC, Git and Python on Fedora.",
+      "matchedPackageIds": [
+        "vlc",
+        "git",
+        "python"
+      ],
+      "newlyAddedToLPF": [],
+      "slmPrediction": {
+        "intent": "install_package",
+        "confidence": 99.6,
+        "topPredictions": [
+          {
+            "intent": "install_package",
+            "score": 99.6
+          },
+          {
+            "intent": "driver_setup",
+            "score": 0.3
+          },
+          {
+            "intent": "systemd_service",
+            "score": 0.0
+          }
+        ],
+        "embeddingNorm": 1.0,
+        "attentionTokens": 10,
+        "latencyMs": 0.74
+      }
+    },
+    {
+      "timestamp": "2026-12-15T13:53:29.932973+00:00",
+      "distro": "fedora",
+      "prompt": "Install VLC, Git and Python on Fedora.",
+      "matchedPackageIds": [
+        "vlc",
+        "git",
+        "python"
+      ],
+      "newlyAddedToLPF": [],
+      "slmPrediction": {
+        "intent": "install_package",
+        "confidence": 99.6,
+        "topPredictions": [
+          {
+            "intent": "install_package",
+            "score": 99.6
+          },
+          {
+            "intent": "driver_setup",
+            "score": 0.3
+          },
+          {
+            "intent": "systemd_service",
+            "score": 0.0
+          }
+        ],
+        "embeddingNorm": 1.0,
+        "attentionTokens": 10,
+        "latencyMs": 1.6
+      }
+    },
+    {
+      "timestamp": "2026-12-15T13:53:24.620757+00:00",
+      "distro": "ubuntu",
+      "prompt": "Install ffmpeg, jq and tmux on Ubuntu",
+      "matchedPackageIds": [
+        "ffmpeg",
+        "tmux",
+        "jq"
+      ],
+      "newlyAddedToLPF": [],
+      "slmPrediction": {
+        "intent": "install_package",
+        "confidence": 99.3,
+        "topPredictions": [
+          {
+            "intent": "install_package",
+            "score": 99.3
+          },
+          {
+            "intent": "driver_setup",
+            "score": 0.5
+          },
+          {
+            "intent": "systemd_service",
+            "score": 0.1
+          }
+        ],
+        "embeddingNorm": 1.0,
+        "attentionTokens": 11,
+        "latencyMs": 0.9
+      }
+    },
+    {
+      "timestamp": "2026-12-15T13:53:24.592799+00:00",
+      "distro": "fedora",
+      "prompt": "Install VLC, Git and Python on Fedora.",
+      "matchedPackageIds": [
+        "vlc",
+        "git",
+        "python"
+      ],
+      "newlyAddedToLPF": [],
+      "slmPrediction": {
+        "intent": "install_package",
+        "confidence": 99.6,
+        "topPredictions": [
+          {
+            "intent": "install_package",
+            "score": 99.6
+          },
+          {
+            "intent": "driver_setup",
+            "score": 0.3
+          },
+          {
+            "intent": "systemd_service",
+            "score": 0.0
+          }
+        ],
+        "embeddingNorm": 1.0,
+        "attentionTokens": 10,
+        "latencyMs": 0.97
+      }
+    },
+    {
+      "timestamp": "2026-12-15T13:49:18.832819+00:00",
+      "distro": "ubuntu",
+      "prompt": "Install ffmpeg, jq and tmux on Ubuntu",
+      "matchedPackageIds": [
+        "ffmpeg",
+        "tmux",
+        "jq"
+      ],
+      "newlyAddedToLPF": [
+        "FFmpeg",
+        "tmux",
+        "jq"
+      ],
+      "slmPrediction": {
+        "intent": "install_package",
+        "confidence": 20.5,
+        "topPredictions": [
+          {
+            "intent": "install_package",
+            "score": 20.5
+          },
+          {
+            "intent": "update_system",
+            "score": 7.8
+          },
+          {
+            "intent": "driver_setup",
+            "score": 6.6
+          }
+        ],
+        "embeddingNorm": 1.0,
+        "attentionTokens": 11,
+        "latencyMs": 0.67
+      }
+    }
+  ],
+  "checkups": [
+    {
+      "id": "chk-1797350890",
+      "timestamp": "2026-12-15T16:08:10.177767+00:00",
+      "trigger": "scheduled",
+      "status": "healthy",
+      "totalPackages": 48,
+      "dynamicSlmPackages": 3,
+      "verifiedPackages": 48,
+      "missingSourceWarnings": 0,
+      "distroCount": 8,
+      "slmProbeAccuracyPct": 100.0,
+      "durationMs": 7.88,
+      "summary": "Audited 48 packages across 8 distros; SLM probe accuracy 100.0% (7.88 ms)."
+    },
+    {
+      "id": "chk-1797350830",
+      "timestamp": "2026-12-15T16:07:10.154138+00:00",
+      "trigger": "scheduled",
+      "status": "healthy",
+      "totalPackages": 48,
+      "dynamicSlmPackages": 3,
+      "verifiedPackages": 48,
+      "missingSourceWarnings": 0,
+      "distroCount": 8,
+      "slmProbeAccuracyPct": 100.0,
+      "durationMs": 4.49,
+      "summary": "Audited 48 packages across 8 distros; SLM probe accuracy 100.0% (4.49 ms)."
+    },
+    {
+      "id": "chk-1797350770",
+      "timestamp": "2026-12-15T16:06:10.095597+00:00",
+      "trigger": "startup",
+      "status": "healthy",
+      "totalPackages": 48,
+      "dynamicSlmPackages": 3,
+      "verifiedPackages": 48,
+      "missingSourceWarnings": 0,
+      "distroCount": 8,
+      "slmProbeAccuracyPct": 100.0,
+      "durationMs": 4.61,
+      "summary": "Audited 48 packages across 8 distros; SLM probe accuracy 100.0% (4.61 ms)."
+    },
+    {
+      "id": "chk-1797350711",
+      "timestamp": "2026-12-15T16:05:11.367404+00:00",
+      "trigger": "scheduled",
+      "status": "healthy",
+      "totalPackages": 48,
+      "dynamicSlmPackages": 3,
+      "verifiedPackages": 48,
+      "missingSourceWarnings": 0,
+      "distroCount": 8,
+      "slmProbeAccuracyPct": 100.0,
+      "durationMs": 6.44,
+      "summary": "Audited 48 packages across 8 distros; SLM probe accuracy 100.0% (6.44 ms)."
+    },
+    {
+      "id": "chk-1797350651",
+      "timestamp": "2026-12-15T16:04:11.343436+00:00",
+      "trigger": "scheduled",
+      "status": "healthy",
+      "totalPackages": 48,
+      "dynamicSlmPackages": 3,
+      "verifiedPackages": 48,
+      "missingSourceWarnings": 0,
+      "distroCount": 8,
+      "slmProbeAccuracyPct": 100.0,
+      "durationMs": 7.55,
+      "summary": "Audited 48 packages across 8 distros; SLM probe accuracy 100.0% (7.55 ms)."
+    },
+    {
+      "id": "chk-1797350591",
+      "timestamp": "2026-12-15T16:03:11.327711+00:00",
+      "trigger": "scheduled",
+      "status": "healthy",
+      "totalPackages": 48,
+      "dynamicSlmPackages": 3,
+      "verifiedPackages": 48,
+      "missingSourceWarnings": 0,
+      "distroCount": 8,
+      "slmProbeAccuracyPct": 100.0,
+      "durationMs": 10.25,
+      "summary": "Audited 48 packages across 8 distros; SLM probe accuracy 100.0% (10.25 ms)."
+    },
+    {
+      "id": "chk-1797350531",
+      "timestamp": "2026-12-15T16:02:11.303842+00:00",
+      "trigger": "scheduled",
+      "status": "healthy",
+      "totalPackages": 48,
+      "dynamicSlmPackages": 3,
+      "verifiedPackages": 48,
+      "missingSourceWarnings": 0,
+      "distroCount": 8,
+      "slmProbeAccuracyPct": 100.0,
+      "durationMs": 9.9,
+      "summary": "Audited 48 packages across 8 distros; SLM probe accuracy 100.0% (9.9 ms)."
+    },
+    {
+      "id": "chk-1797350471",
+      "timestamp": "2026-12-15T16:01:11.284004+00:00",
+      "trigger": "scheduled",
+      "status": "healthy",
+      "totalPackages": 48,
+      "dynamicSlmPackages": 3,
+      "verifiedPackages": 48,
+      "missingSourceWarnings": 0,
+      "distroCount": 8,
+      "slmProbeAccuracyPct": 100.0,
+      "durationMs": 9.22,
+      "summary": "Audited 48 packages across 8 distros; SLM probe accuracy 100.0% (9.22 ms)."
+    },
+    {
+      "id": "chk-1797350411",
+      "timestamp": "2026-12-15T16:00:11.266566+00:00",
+      "trigger": "startup",
+      "status": "healthy",
+      "totalPackages": 48,
+      "dynamicSlmPackages": 3,
+      "verifiedPackages": 48,
+      "missingSourceWarnings": 0,
+      "distroCount": 8,
+      "slmProbeAccuracyPct": 100.0,
+      "durationMs": 7.13,
+      "summary": "Audited 48 packages across 8 distros; SLM probe accuracy 100.0% (7.13 ms)."
+    },
+    {
+      "id": "chk-1797350319",
+      "timestamp": "2026-12-15T15:58:39.525214+00:00",
+      "trigger": "scheduled",
+      "status": "healthy",
+      "totalPackages": 48,
+      "dynamicSlmPackages": 3,
+      "verifiedPackages": 48,
+      "missingSourceWarnings": 0,
+      "distroCount": 8,
+      "slmProbeAccuracyPct": 100.0,
+      "durationMs": 10.75,
+      "summary": "Audited 48 packages across 8 distros; SLM probe accuracy 100.0% (10.75 ms)."
+    },
+    {
+      "id": "chk-1797350259",
+      "timestamp": "2026-12-15T15:57:39.503191+00:00",
+      "trigger": "scheduled",
+      "status": "healthy",
+      "totalPackages": 48,
+      "dynamicSlmPackages": 3,
+      "verifiedPackages": 48,
+      "missingSourceWarnings": 0,
+      "distroCount": 8,
+      "slmProbeAccuracyPct": 100.0,
+      "durationMs": 7.08,
+      "summary": "Audited 48 packages across 8 distros; SLM probe accuracy 100.0% (7.08 ms)."
+    },
+    {
+      "id": "chk-1797350199",
+      "timestamp": "2026-12-15T15:56:39.491498+00:00",
+      "trigger": "startup",
+      "status": "healthy",
+      "totalPackages": 48,
+      "dynamicSlmPackages": 3,
+      "verifiedPackages": 48,
+      "missingSourceWarnings": 0,
+      "distroCount": 8,
+      "slmProbeAccuracyPct": 100.0,
+      "durationMs": 6.21,
+      "summary": "Audited 48 packages across 8 distros; SLM probe accuracy 100.0% (6.21 ms)."
+    },
+    {
+      "id": "chk-1797350119",
+      "timestamp": "2026-12-15T15:55:19.930259+00:00",
+      "trigger": "scheduled",
+      "status": "healthy",
+      "totalPackages": 48,
+      "dynamicSlmPackages": 3,
+      "verifiedPackages": 48,
+      "missingSourceWarnings": 0,
+      "distroCount": 8,
+      "slmProbeAccuracyPct": 100.0,
+      "durationMs": 8.07,
+      "summary": "Audited 48 packages across 8 distros; SLM probe accuracy 100.0% (8.07 ms)."
+    },
+    {
+      "id": "chk-1797350059",
+      "timestamp": "2026-12-15T15:54:19.913071+00:00",
+      "trigger": "scheduled",
+      "status": "healthy",
+      "totalPackages": 48,
+      "dynamicSlmPackages": 3,
+      "verifiedPackages": 48,
+      "missingSourceWarnings": 0,
+      "distroCount": 8,
+      "slmProbeAccuracyPct": 100.0,
+      "durationMs": 7.52,
+      "summary": "Audited 48 packages across 8 distros; SLM probe accuracy 100.0% (7.52 ms)."
+    },
+    {
+      "id": "chk-1797349999",
+      "timestamp": "2026-12-15T15:53:19.890388+00:00",
+      "trigger": "scheduled",
+      "status": "healthy",
+      "totalPackages": 48,
+      "dynamicSlmPackages": 3,
+      "verifiedPackages": 48,
+      "missingSourceWarnings": 0,
+      "distroCount": 8,
+      "slmProbeAccuracyPct": 100.0,
+      "durationMs": 7.91,
+      "summary": "Audited 48 packages across 8 distros; SLM probe accuracy 100.0% (7.91 ms)."
+    }
+  ]
+}
