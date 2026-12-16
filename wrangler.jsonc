@@ -1,26 +1,8 @@
 {
-  "$schema": "node_modules/wrangler/config-schema.json",
   "name": "linux-buddy",
-  "main": "src/worker.py",
   "compatibility_date": "2026-12-15",
-  "compatibility_flags": ["python_workers"],
   "assets": {
     "directory": "./dist",
-    "binding": "ASSETS",
-    "not_found_handling": "single-page-application",
-    "run_worker_first": ["/api/*"]
-  },
-  "vars": {
-    "CLOUDFLARE_WORKER": "1"
+    "not_found_handling": "single-page-application"
   }
-  // Optional: enable persistent Community KB storage after creating a Cloudflare D1 database
-  // with `npx wrangler d1 create linux-buddy-db` and applying `schema.sql`:
-  // ,
-  // "d1_databases": [
-  //   {
-  //     "binding": "DB",
-  //     "database_name": "linux-buddy-db",
-  //     "database_id": "<YOUR_D1_DATABASE_ID>"
-  //   }
-  // ]
 }
