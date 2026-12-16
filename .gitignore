@@ -6,3 +6,8 @@ __pycache__/
 *.tsbuildinfo
 .venv/
 venv/
+frontend-only/
+.wrangler/
+python_modules/
+pylock.toml
+.dev.vars

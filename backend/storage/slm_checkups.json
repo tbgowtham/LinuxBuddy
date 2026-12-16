@@ -1,5 +1,5 @@
 {
-  "totalCommandSyncs": 13,
+  "totalCommandSyncs": 17,
   "recentCommandPackages": [
     "python",
     "git",
@@ -9,6 +9,134 @@
     "ffmpeg"
   ],
   "syncEvents": [
+    {
+      "timestamp": "2026-12-16T05:43:37.872493+00:00",
+      "distro": "fedora",
+      "prompt": "Install VLC, Git and Python on Fedora.",
+      "matchedPackageIds": [
+        "vlc",
+        "git",
+        "python"
+      ],
+      "newlyAddedToLPF": [],
+      "slmPrediction": {
+        "intent": "install_package",
+        "confidence": 99.6,
+        "topPredictions": [
+          {
+            "intent": "install_package",
+            "score": 99.6
+          },
+          {
+            "intent": "driver_setup",
+            "score": 0.3
+          },
+          {
+            "intent": "systemd_service",
+            "score": 0.0
+          }
+        ],
+        "embeddingNorm": 1.0,
+        "attentionTokens": 10,
+        "latencyMs": 2.05
+      }
+    },
+    {
+      "timestamp": "2026-12-16T05:43:35.692102+00:00",
+      "distro": "fedora",
+      "prompt": "Install VLC, Git and Python on Fedora.",
+      "matchedPackageIds": [
+        "vlc",
+        "git",
+        "python"
+      ],
+      "newlyAddedToLPF": [],
+      "slmPrediction": {
+        "intent": "install_package",
+        "confidence": 99.6,
+        "topPredictions": [
+          {
+            "intent": "install_package",
+            "score": 99.6
+          },
+          {
+            "intent": "driver_setup",
+            "score": 0.3
+          },
+          {
+            "intent": "systemd_service",
+            "score": 0.0
+          }
+        ],
+        "embeddingNorm": 1.0,
+        "attentionTokens": 10,
+        "latencyMs": 3.14
+      }
+    },
+    {
+      "timestamp": "2026-12-16T05:41:44.369811+00:00",
+      "distro": "fedora",
+      "prompt": "Install VLC, Git and Python on Fedora.",
+      "matchedPackageIds": [
+        "vlc",
+        "git",
+        "python"
+      ],
+      "newlyAddedToLPF": [],
+      "slmPrediction": {
+        "intent": "install_package",
+        "confidence": 99.6,
+        "topPredictions": [
+          {
+            "intent": "install_package",
+            "score": 99.6
+          },
+          {
+            "intent": "driver_setup",
+            "score": 0.3
+          },
+          {
+            "intent": "systemd_service",
+            "score": 0.0
+          }
+        ],
+        "embeddingNorm": 1.0,
+        "attentionTokens": 10,
+        "latencyMs": 3.18
+      }
+    },
+    {
+      "timestamp": "2026-12-16T05:39:34.687326+00:00",
+      "distro": "fedora",
+      "prompt": "Install VLC, Git and Python on Fedora.",
+      "matchedPackageIds": [
+        "vlc",
+        "git",
+        "python"
+      ],
+      "newlyAddedToLPF": [],
+      "slmPrediction": {
+        "intent": "install_package",
+        "confidence": 99.6,
+        "topPredictions": [
+          {
+            "intent": "install_package",
+            "score": 99.6
+          },
+          {
+            "intent": "driver_setup",
+            "score": 0.3
+          },
+          {
+            "intent": "systemd_service",
+            "score": 0.0
+          }
+        ],
+        "embeddingNorm": 1.0,
+        "attentionTokens": 10,
+        "latencyMs": 1.84
+      }
+    },
     {
       "timestamp": "2026-12-15T15:24:48.217762+00:00",
       "distro": "fedora",
@@ -360,80 +488,12 @@
         "attentionTokens": 11,
         "latencyMs": 0.9
       }
-    },
-    {
-      "timestamp": "2026-12-15T13:53:24.592799+00:00",
-      "distro": "fedora",
-      "prompt": "Install VLC, Git and Python on Fedora.",
-      "matchedPackageIds": [
-        "vlc",
-        "git",
-        "python"
-      ],
-      "newlyAddedToLPF": [],
-      "slmPrediction": {
-        "intent": "install_package",
-        "confidence": 99.6,
-        "topPredictions": [
-          {
-            "intent": "install_package",
-            "score": 99.6
-          },
-          {
-            "intent": "driver_setup",
-            "score": 0.3
-          },
-          {
-            "intent": "systemd_service",
-            "score": 0.0
-          }
-        ],
-        "embeddingNorm": 1.0,
-        "attentionTokens": 10,
-        "latencyMs": 0.97
-      }
-    },
-    {
-      "timestamp": "2026-12-15T13:49:18.832819+00:00",
-      "distro": "ubuntu",
-      "prompt": "Install ffmpeg, jq and tmux on Ubuntu",
-      "matchedPackageIds": [
-        "ffmpeg",
-        "tmux",
-        "jq"
-      ],
-      "newlyAddedToLPF": [
-        "FFmpeg",
-        "tmux",
-        "jq"
-      ],
-      "slmPrediction": {
-        "intent": "install_package",
-        "confidence": 20.5,
-        "topPredictions": [
-          {
-            "intent": "install_package",
-            "score": 20.5
-          },
-          {
-            "intent": "update_system",
-            "score": 7.8
-          },
-          {
-            "intent": "driver_setup",
-            "score": 6.6
-          }
-        ],
-        "embeddingNorm": 1.0,
-        "attentionTokens": 11,
-        "latencyMs": 0.67
-      }
     }
   ],
   "checkups": [
     {
-      "id": "chk-1797387166",
-      "timestamp": "2026-12-16T02:12:46.656005+00:00",
+      "id": "chk-1797404670",
+      "timestamp": "2026-12-16T07:04:30.219743+00:00",
       "trigger": "scheduled",
       "status": "healthy",
       "totalPackages": 48,
@@ -442,12 +502,12 @@
       "missingSourceWarnings": 0,
       "distroCount": 8,
       "slmProbeAccuracyPct": 100.0,
-      "durationMs": 3.56,
-      "summary": "Audited 48 packages across 8 distros; SLM probe accuracy 100.0% (3.56 ms)."
+      "durationMs": 7.17,
+      "summary": "Audited 48 packages across 8 distros; SLM probe accuracy 100.0% (7.17 ms)."
     },
     {
-      "id": "chk-1797387106",
-      "timestamp": "2026-12-16T02:11:46.645322+00:00",
+      "id": "chk-1797404610",
+      "timestamp": "2026-12-16T07:03:30.200902+00:00",
       "trigger": "scheduled",
       "status": "healthy",
       "totalPackages": 48,
@@ -456,12 +516,12 @@
       "missingSourceWarnings": 0,
       "distroCount": 8,
       "slmProbeAccuracyPct": 100.0,
-      "durationMs": 5.06,
-      "summary": "Audited 48 packages across 8 distros; SLM probe accuracy 100.0% (5.06 ms)."
+      "durationMs": 4.11,
+      "summary": "Audited 48 packages across 8 distros; SLM probe accuracy 100.0% (4.11 ms)."
     },
     {
-      "id": "chk-1797387046",
-      "timestamp": "2026-12-16T02:10:46.622940+00:00",
+      "id": "chk-1797404550",
+      "timestamp": "2026-12-16T07:02:30.179655+00:00",
       "trigger": "scheduled",
       "status": "healthy",
       "totalPackages": 48,
@@ -470,12 +530,12 @@
       "missingSourceWarnings": 0,
       "distroCount": 8,
       "slmProbeAccuracyPct": 100.0,
-      "durationMs": 4.15,
-      "summary": "Audited 48 packages across 8 distros; SLM probe accuracy 100.0% (4.15 ms)."
+      "durationMs": 6.77,
+      "summary": "Audited 48 packages across 8 distros; SLM probe accuracy 100.0% (6.77 ms)."
     },
     {
-      "id": "chk-1797386986",
-      "timestamp": "2026-12-16T02:09:46.602237+00:00",
+      "id": "chk-1797404490",
+      "timestamp": "2026-12-16T07:01:30.165288+00:00",
       "trigger": "startup",
       "status": "healthy",
       "totalPackages": 48,
@@ -484,12 +544,12 @@
       "missingSourceWarnings": 0,
       "distroCount": 8,
       "slmProbeAccuracyPct": 100.0,
-      "durationMs": 10.35,
-      "summary": "Audited 48 packages across 8 distros; SLM probe accuracy 100.0% (10.35 ms)."
+      "durationMs": 5.84,
+      "summary": "Audited 48 packages across 8 distros; SLM probe accuracy 100.0% (5.84 ms)."
     },
     {
-      "id": "chk-1797350890",
-      "timestamp": "2026-12-15T16:08:10.177767+00:00",
+      "id": "chk-1797404468",
+      "timestamp": "2026-12-16T07:01:08.294454+00:00",
       "trigger": "scheduled",
       "status": "healthy",
       "totalPackages": 48,
@@ -498,12 +558,12 @@
       "missingSourceWarnings": 0,
       "distroCount": 8,
       "slmProbeAccuracyPct": 100.0,
-      "durationMs": 7.88,
-      "summary": "Audited 48 packages across 8 distros; SLM probe accuracy 100.0% (7.88 ms)."
+      "durationMs": 8.75,
+      "summary": "Audited 48 packages across 8 distros; SLM probe accuracy 100.0% (8.75 ms)."
     },
     {
-      "id": "chk-1797350830",
-      "timestamp": "2026-12-15T16:07:10.154138+00:00",
+      "id": "chk-1797404408",
+      "timestamp": "2026-12-16T07:00:08.265807+00:00",
       "trigger": "scheduled",
       "status": "healthy",
       "totalPackages": 48,
@@ -512,26 +572,12 @@
       "missingSourceWarnings": 0,
       "distroCount": 8,
       "slmProbeAccuracyPct": 100.0,
-      "durationMs": 4.49,
-      "summary": "Audited 48 packages across 8 distros; SLM probe accuracy 100.0% (4.49 ms)."
+      "durationMs": 12.09,
+      "summary": "Audited 48 packages across 8 distros; SLM probe accuracy 100.0% (12.09 ms)."
     },
     {
-      "id": "chk-1797350770",
-      "timestamp": "2026-12-15T16:06:10.095597+00:00",
-      "trigger": "startup",
-      "status": "healthy",
-      "totalPackages": 48,
-      "dynamicSlmPackages": 3,
-      "verifiedPackages": 48,
-      "missingSourceWarnings": 0,
-      "distroCount": 8,
-      "slmProbeAccuracyPct": 100.0,
-      "durationMs": 4.61,
-      "summary": "Audited 48 packages across 8 distros; SLM probe accuracy 100.0% (4.61 ms)."
-    },
-    {
-      "id": "chk-1797350711",
-      "timestamp": "2026-12-15T16:05:11.367404+00:00",
+      "id": "chk-1797404348",
+      "timestamp": "2026-12-16T06:59:08.247224+00:00",
       "trigger": "scheduled",
       "status": "healthy",
       "totalPackages": 48,
@@ -540,12 +586,12 @@
       "missingSourceWarnings": 0,
       "distroCount": 8,
       "slmProbeAccuracyPct": 100.0,
-      "durationMs": 6.44,
-      "summary": "Audited 48 packages across 8 distros; SLM probe accuracy 100.0% (6.44 ms)."
+      "durationMs": 5.2,
+      "summary": "Audited 48 packages across 8 distros; SLM probe accuracy 100.0% (5.2 ms)."
     },
     {
-      "id": "chk-1797350651",
-      "timestamp": "2026-12-15T16:04:11.343436+00:00",
+      "id": "chk-1797404288",
+      "timestamp": "2026-12-16T06:58:08.216285+00:00",
       "trigger": "scheduled",
       "status": "healthy",
       "totalPackages": 48,
@@ -554,12 +600,12 @@
       "missingSourceWarnings": 0,
       "distroCount": 8,
       "slmProbeAccuracyPct": 100.0,
-      "durationMs": 7.55,
-      "summary": "Audited 48 packages across 8 distros; SLM probe accuracy 100.0% (7.55 ms)."
+      "durationMs": 9.48,
+      "summary": "Audited 48 packages across 8 distros; SLM probe accuracy 100.0% (9.48 ms)."
     },
     {
-      "id": "chk-1797350591",
-      "timestamp": "2026-12-15T16:03:11.327711+00:00",
+      "id": "chk-1797404228",
+      "timestamp": "2026-12-16T06:57:08.153656+00:00",
       "trigger": "scheduled",
       "status": "healthy",
       "totalPackages": 48,
@@ -568,12 +614,12 @@
       "missingSourceWarnings": 0,
       "distroCount": 8,
       "slmProbeAccuracyPct": 100.0,
-      "durationMs": 10.25,
-      "summary": "Audited 48 packages across 8 distros; SLM probe accuracy 100.0% (10.25 ms)."
+      "durationMs": 8.46,
+      "summary": "Audited 48 packages across 8 distros; SLM probe accuracy 100.0% (8.46 ms)."
     },
     {
-      "id": "chk-1797350531",
-      "timestamp": "2026-12-15T16:02:11.303842+00:00",
+      "id": "chk-1797404168",
+      "timestamp": "2026-12-16T06:56:08.134852+00:00",
       "trigger": "scheduled",
       "status": "healthy",
       "totalPackages": 48,
@@ -582,12 +628,12 @@
       "missingSourceWarnings": 0,
       "distroCount": 8,
       "slmProbeAccuracyPct": 100.0,
-      "durationMs": 9.9,
-      "summary": "Audited 48 packages across 8 distros; SLM probe accuracy 100.0% (9.9 ms)."
+      "durationMs": 11.35,
+      "summary": "Audited 48 packages across 8 distros; SLM probe accuracy 100.0% (11.35 ms)."
     },
     {
-      "id": "chk-1797350471",
-      "timestamp": "2026-12-15T16:01:11.284004+00:00",
+      "id": "chk-1797404108",
+      "timestamp": "2026-12-16T06:55:08.110258+00:00",
       "trigger": "scheduled",
       "status": "healthy",
       "totalPackages": 48,
@@ -596,26 +642,12 @@
       "missingSourceWarnings": 0,
       "distroCount": 8,
       "slmProbeAccuracyPct": 100.0,
-      "durationMs": 9.22,
-      "summary": "Audited 48 packages across 8 distros; SLM probe accuracy 100.0% (9.22 ms)."
+      "durationMs": 9.64,
+      "summary": "Audited 48 packages across 8 distros; SLM probe accuracy 100.0% (9.64 ms)."
     },
     {
-      "id": "chk-1797350411",
-      "timestamp": "2026-12-15T16:00:11.266566+00:00",
-      "trigger": "startup",
-      "status": "healthy",
-      "totalPackages": 48,
-      "dynamicSlmPackages": 3,
-      "verifiedPackages": 48,
-      "missingSourceWarnings": 0,
-      "distroCount": 8,
-      "slmProbeAccuracyPct": 100.0,
-      "durationMs": 7.13,
-      "summary": "Audited 48 packages across 8 distros; SLM probe accuracy 100.0% (7.13 ms)."
-    },
-    {
-      "id": "chk-1797350319",
-      "timestamp": "2026-12-15T15:58:39.525214+00:00",
+      "id": "chk-1797404048",
+      "timestamp": "2026-12-16T06:54:08.084370+00:00",
       "trigger": "scheduled",
       "status": "healthy",
       "totalPackages": 48,
@@ -624,12 +656,12 @@
       "missingSourceWarnings": 0,
       "distroCount": 8,
       "slmProbeAccuracyPct": 100.0,
-      "durationMs": 10.75,
-      "summary": "Audited 48 packages across 8 distros; SLM probe accuracy 100.0% (10.75 ms)."
+      "durationMs": 8.36,
+      "summary": "Audited 48 packages across 8 distros; SLM probe accuracy 100.0% (8.36 ms)."
     },
     {
-      "id": "chk-1797350259",
-      "timestamp": "2026-12-15T15:57:39.503191+00:00",
+      "id": "chk-1797403988",
+      "timestamp": "2026-12-16T06:53:08.057319+00:00",
       "trigger": "scheduled",
       "status": "healthy",
       "totalPackages": 48,
@@ -638,8 +670,36 @@
       "missingSourceWarnings": 0,
       "distroCount": 8,
       "slmProbeAccuracyPct": 100.0,
-      "durationMs": 7.08,
-      "summary": "Audited 48 packages across 8 distros; SLM probe accuracy 100.0% (7.08 ms)."
+      "durationMs": 8.04,
+      "summary": "Audited 48 packages across 8 distros; SLM probe accuracy 100.0% (8.04 ms)."
+    },
+    {
+      "id": "chk-1797403928",
+      "timestamp": "2026-12-16T06:52:08.040593+00:00",
+      "trigger": "scheduled",
+      "status": "healthy",
+      "totalPackages": 48,
+      "dynamicSlmPackages": 3,
+      "verifiedPackages": 48,
+      "missingSourceWarnings": 0,
+      "distroCount": 8,
+      "slmProbeAccuracyPct": 100.0,
+      "durationMs": 8.2,
+      "summary": "Audited 48 packages across 8 distros; SLM probe accuracy 100.0% (8.2 ms)."
+    },
+    {
+      "id": "chk-1797403868",
+      "timestamp": "2026-12-16T06:51:08.009897+00:00",
+      "trigger": "scheduled",
+      "status": "healthy",
+      "totalPackages": 48,
+      "dynamicSlmPackages": 3,
+      "verifiedPackages": 48,
+      "missingSourceWarnings": 0,
+      "distroCount": 8,
+      "slmProbeAccuracyPct": 100.0,
+      "durationMs": 10.15,
+      "summary": "Audited 48 packages across 8 distros; SLM probe accuracy 100.0% (10.15 ms)."
     }
   ]
 }
